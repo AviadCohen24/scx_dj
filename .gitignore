@@ -1,0 +1,11 @@
+# local VM: disk images, private SSH key, logs
+vm/
+
+# build outputs and fetched headers
+*.o
+scx/
+vmlinux.h
+__pycache__/
+
+# test audio
+*.wav
